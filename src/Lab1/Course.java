@@ -6,12 +6,20 @@ public class Course {
     private String courseName;
     private int creditHours;
     private Instructor instructor;
+    private String department;
 
     public Course(String courseId, String courseName, int creditHours, Instructor instructor) {
         this.courseId = courseId;
         this.courseName = courseName;
         this.creditHours = creditHours;
         this.instructor = instructor;
+
+    }
+    public Course(int courseId, String courseName, int creditHours, String department) {
+        this.courseId = String.valueOf(courseId);
+        this.courseName = courseName;
+        this.creditHours = creditHours;
+        this.department = department;
     }
 
     public String getCourseId() {
@@ -46,6 +54,14 @@ public class Course {
         this.instructor = instructor;
     }
 
+    public String getDepartment() {
+        return department;
+    }
+
+    public void setDepartment(String department) {
+        this.department = department;
+    }
+
     @Override
     public String toString() {
         return "Course{" +
@@ -53,6 +69,7 @@ public class Course {
                 ", courseName='" + courseName + '\'' +
                 ", creditHours=" + creditHours +
                 ", instructor=" + instructor +
+                ", department='" + department + '\'' +
                 '}';
     }
 }

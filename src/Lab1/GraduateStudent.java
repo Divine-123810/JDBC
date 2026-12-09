@@ -11,6 +11,11 @@ public class GraduateStudent extends Student{
         this.researchBonus = researchBonus;
     }
 
+    public GraduateStudent(int StudentId, String StudentName, String EmailAddress, int age, String gender, String department , int yearOfStudy) {
+        super(StudentId, StudentName, EmailAddress, age, gender, department, yearOfStudy);
+
+    }
+
     public double getGrades() {
         return grades;
     }
@@ -26,6 +31,10 @@ public class GraduateStudent extends Student{
     public void setResearchBonus(double researchBonus) {
         this.researchBonus = researchBonus;
     }
+@Override
+public String getStudentType() {
+    return "Graduate";
+}
 
     @Override
     public  double calculateGPA(){

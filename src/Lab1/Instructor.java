@@ -8,6 +8,7 @@ public class Instructor {
     private String department;
     private List<Course> course;
 
+
     public Instructor(int instructorId, String instructorName, String department, List<Course> course) {
         this.instructorId = instructorId;
         this.instructorName = instructorName;

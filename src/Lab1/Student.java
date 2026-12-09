@@ -12,11 +12,12 @@ public class Student {
     private String gender;
     private String department;
     private Set<Course> course;
+    private int yearOfStudy;
 
     public Student(int studentId, String studentName, String emailAddress, int age, String gender) {
-       this.StudentId = studentId;
-       this.StudentName = studentName;
-       this.EmailAddress = emailAddress;
+       this.StudentId = StudentId;
+       this.StudentName = StudentName;
+       this.EmailAddress = EmailAddress;
         this.age = age;
         this.gender = gender;
 
@@ -30,6 +31,19 @@ public class Student {
         this.gender = gender;
         this.department= department;
         this.course = course;
+
+    }
+
+    public Student(int StudentId, String
+                   StudentName, String EmailAddress, int age, String gender, String department, int yearOfStudy) {
+
+        this.StudentId = StudentId;
+        this.StudentName = StudentName;
+        this.EmailAddress = EmailAddress;
+        this.age = age;
+        this.gender = gender;
+        this.department = department;
+        this.yearOfStudy = yearOfStudy;
     }
 
     public int getStudentId() {
@@ -92,6 +106,18 @@ public class Student {
         return 0.0;
     }
 
+    public int getYearOfStudy() {
+        return yearOfStudy;
+    }
+
+    public void setYearOfStudy(int yearOfStudy) {
+
+        this.yearOfStudy = yearOfStudy;
+    }
+
+     public String getStudentType(){
+        return "Undergraduate";
+     }
     @Override
     public String toString() {
         return "Student{" +

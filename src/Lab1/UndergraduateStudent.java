@@ -8,6 +8,10 @@ public class UndergraduateStudent extends Student{
         this.grades = grades;
     }
 
+    public UndergraduateStudent( int StudentId, String StudentName, String EmailAddress,int age, String gender, String department, int yearOfStudy){
+        super(StudentId, StudentName, EmailAddress, age, gender, department,yearOfStudy);
+    }
+
     public double getGrades() {
         return grades;
     }
@@ -16,6 +20,10 @@ public class UndergraduateStudent extends Student{
         this.grades = grades;
     }
 
+    @Override
+    public String getStudentType(){
+        return "Undergraduate";
+    }
     @Override
     public double calculateGPA(){
         return (grades * 20)/100;
