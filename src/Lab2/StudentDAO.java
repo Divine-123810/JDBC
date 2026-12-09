@@ -11,4 +11,6 @@ public interface StudentDAO {
     Student findById(int StudentId) throws  SQLException;
     boolean updateStudentEmail(int StudentId,String newEmail) throws SQLException;
     boolean deleteById(int StudentId) throws SQLException;
+    void createTable() throws SQLException;
+    void dropTable() throws SQLException;
 }
